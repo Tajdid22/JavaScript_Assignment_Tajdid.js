@@ -1,0 +1,16 @@
+//Warning: Eita purata Google theke copy korsi
+
+
+ECMAScript 6 (ES6 or ECMAScript 2015) introduced significant enhancements to JavaScript,
+ making the code cleaner, more readable, and more efficient. 
+ Key features include improved variable declarations, concise functions, and better data handling.
+
+let and const
+let and const provide block-scoped variable declarations, 
+which is a key improvement over the function-scoped var keyword.
+
+let: Declares a variable whose value can be reassigned.
+const: Declares a "constant" variable that cannot be reassigned after initialization. 
+If the constant holds an object or array,
+ its properties or elements can still be modified,
+ but the reference itself cannot.

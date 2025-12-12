@@ -1,0 +1,4 @@
+JavaScript is a high level, interpreted programming language mainly used for web.
+History: It's created in 1995 by Brenden Eich at Netscape.
+Engine: Execute JS code, e.g., V8.
+Runtime: Environment where  JS runs, e.g., Node.js.
